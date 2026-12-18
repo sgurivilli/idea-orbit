@@ -1,0 +1,22 @@
+{
+  "appId": "com.sgurivilli.ideaorbit",
+  "appName": "Idea Orbit",
+  "webDir": "www",
+  "backgroundColor": "#6d5efc",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#6d5efc",
+    "scrollEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#6d5efc",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DEFAULT"
+    }
+  }
+}
